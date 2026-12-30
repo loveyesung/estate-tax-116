@@ -69,8 +69,10 @@ header{padding:2mm 0 3mm}h1{font-size:17pt;margin:2mm 0}.lede{font-size:10pt;mar
 .card .big{font-size:14pt}.card .label,.card .desc{font-size:9pt}
 .layout{display:block}section.step{padding:4mm;margin-bottom:4mm;box-shadow:none;border:1px solid #999}
 section.step h2{font-size:13pt;margin:0 0 1mm}.sub{font-size:9.5pt;margin-bottom:2mm}
-.row{grid-template-columns:8mm 1fr 52mm;gap:3mm;padding:1.6mm 0}.num{width:7mm;height:7mm;font-size:9pt;background:#fff;color:#000;border:1.5px solid #555}
-.item .t{font-size:10.5pt}.item .d{font-size:9pt}
+.row{grid-template-columns:8mm 1fr 52mm;grid-template-areas:none;gap:3mm;padding:1.6mm 0}
+.num{grid-area:auto;width:7mm;height:7mm;font-size:9pt;background:#fff;color:#000;border:1.5px solid #555}
+.item{grid-area:auto}.field{grid-area:auto}
+.item .name{font-size:10.5pt}.item .desc{font-size:9pt}.item .remark{font-size:8.5pt}
 input[type="text"],input[type="number"]{border:1.5px solid #555;border-radius:1.5mm;background:#fff;padding:1.8mm 2.5mm;font-size:10.5pt}
 .people input{width:16mm}.total{padding:3mm 4mm;margin-top:3mm;font-size:11pt;background:#fff;color:#000;border-color:#000}
 section.step.result{background:#fff;color:#000;border:2px solid #000;break-inside:avoid}
